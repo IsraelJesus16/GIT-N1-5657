@@ -1,0 +1,47 @@
+h1 {
+    background-color: blue;
+    color: red;
+    text-align: center;
+}
+
+.seccion1 {
+    background-color: aqua;
+    color: red;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.seccion2 {
+    background-color: gray;
+    color: red;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#videos {
+    color: darkblue;
+    background-color: green;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#video2 {
+    color: purple;
+    background-color: lawngreen;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.importante {
+    background-color: lime;
+    color: black;
+    text-align: center;
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.footer {
+    text-align: center;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: darkolivegreen;
+    color: black;
+}
